@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "531664864512",
+    "project_id": "broadcast-app-l",
+    "storage_bucket": "broadcast-app-l.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531664864512:android:061c3820187082c92cdfe5",
+        "android_client_info": {
+          "package_name": "com.himanshu.broadcastapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531664864512-5t2lqc67ha4stvrp0vesh2o5s758h4rb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs6zMC25jEMeVnLqpSYC8LnsYdj2bTzgo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531664864512-5t2lqc67ha4stvrp0vesh2o5s758h4rb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531664864512:android:a7e60781a13a05fa2cdfe5",
+        "android_client_info": {
+          "package_name": "com.himanshu.ussadhk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531664864512-5t2lqc67ha4stvrp0vesh2o5s758h4rb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs6zMC25jEMeVnLqpSYC8LnsYdj2bTzgo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531664864512-5t2lqc67ha4stvrp0vesh2o5s758h4rb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

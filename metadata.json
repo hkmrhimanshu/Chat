@@ -1,0 +1,6 @@
+{
+  "name": "USSADHK",
+  "description": "USSADHK messaging application with chats, profile, settings, and owner panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

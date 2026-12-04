@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">USSADHK</string>
+    <string name="channel_broadcasts_name">Broadcasts</string>
+    <string name="channel_broadcasts_desc">Official broadcasts from Owner and Admins</string>
+    <string name="channel_polls_name">Polls</string>
+    <string name="channel_polls_desc">New polls, closing alerts, and published results</string>
+    <string name="channel_account_name">Account &amp; Appeals</string>
+    <string name="channel_account_desc">Ban appeal decisions and account security notices</string>
+</resources>
